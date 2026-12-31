@@ -2,7 +2,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font:400 1.0625rem/1.5 "Host Grotesk",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);overflow-x:clip;
-  --edge:clamp(1.25rem,2.2vw,2.5rem);--gap:clamp(6rem,11vw,11rem)}
+  --edge:clamp(1.25rem,2.2vw,2.5rem);--gap:clamp(3.75rem,6vw,6.5rem)}
 img,video{display:block;max-width:100%;height:auto}
 img.broken{background:#d9d9dc}
 a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
@@ -23,7 +23,7 @@ nav a:hover,nav a:focus-visible{background-size:100% 1px}
    Layers from back to front: backdrop, giant name, rule, cut-out portrait, small text.
    Every measurement hangs off the portrait height, so the name always
    tucks behind the head by the same amount. */
-.hero{position:relative;isolation:isolate;overflow:hidden;height:100svh;min-height:560px;max-height:1200px;background:var(--backdrop);
+.hero{position:relative;isolation:isolate;overflow:hidden;height:100svh;min-height:500px;max-height:1200px;background:var(--backdrop);
   --h:min(93svh,61vw,1116px);--w:calc(var(--h)*.8514);--cx:42vw;--fs:clamp(7rem,11.9vw,20rem)}
 .hero>*{position:absolute}
 .backdrop{inset:0;z-index:0;background:radial-gradient(60% 75% at 46% 38%,#ffffff30,transparent 70%),radial-gradient(120% 90% at 50% 50%,transparent 55%,#14162022)}
@@ -65,9 +65,9 @@ html[data-motion=off]{scroll-behavior:auto}html[data-motion=off] *{transition:no
 
 /* ---------- Home sections ---------- */
 main>section{padding:var(--gap) var(--edge) 0}
-section>h2{font-size:clamp(2rem,3.6vw,3.5rem);line-height:1.05;letter-spacing:-.025em;margin-bottom:clamp(2rem,4vw,4rem)}
+section>h2{font-size:clamp(2rem,3.6vw,3.5rem);line-height:1.05;letter-spacing:-.025em;margin-bottom:clamp(1.5rem,2.4vw,2.5rem)}
 .feature{display:grid;grid-template-columns:repeat(12,1fr);column-gap:clamp(1rem,2vw,2rem);align-items:end}
-.feature+.feature{margin-top:clamp(5rem,9vw,9rem)}
+.feature+.feature{margin-top:clamp(3rem,4.5vw,5rem)}
 .frames{display:grid;grid-template-columns:repeat(3,1fr);grid-column:1/9;margin-left:calc(var(--edge)*-1);overflow:hidden}
 .frames img{width:100%}
 .feature-text{grid-column:9/13}
@@ -105,7 +105,7 @@ dt{color:var(--quiet)}
 
 /* ---------- Proof, showreel, services, results ---------- */
 .quiet{color:var(--quiet)}
-main>.proof{padding-top:clamp(3rem,5.5vw,5.5rem)}
+main>.proof{padding-top:clamp(2.5rem,4vw,4.25rem)}
 .proof dl{display:grid;grid-template-columns:5fr 2fr 2.4fr 2.4fr;gap:2rem clamp(1.5rem,3vw,3rem);align-items:end}
 .proof dl div{display:block}
 .proof dd{font-size:clamp(2.75rem,4.6vw,4.75rem);line-height:1;letter-spacing:-.04em;margin-bottom:.6rem}
@@ -113,7 +113,7 @@ main>.proof{padding-top:clamp(3rem,5.5vw,5.5rem)}
 .proof dt{color:var(--ink);max-width:26ch;min-height:4.5em}
 .proof dl div:first-child dt{max-width:44ch}
 .proof .link{padding:.1rem 0 .3rem;background-position:0 calc(100% - .25rem)}
-.brands{margin-top:clamp(2.5rem,4vw,4rem);padding-top:1.25rem;border-top:1px solid var(--ink);font-size:clamp(1.25rem,1.9vw,1.75rem);line-height:1.35;letter-spacing:-.01em}
+.brands{margin-top:clamp(1.75rem,2.5vw,2.75rem);padding-top:1.25rem;border-top:1px solid var(--ink);font-size:clamp(1.25rem,1.9vw,1.75rem);line-height:1.35;letter-spacing:-.01em}
 .brands span{display:block;font-size:1.0625rem;letter-spacing:0;color:var(--quiet);margin-bottom:.2rem}
 .reel-section{display:grid;grid-template-columns:3fr 9fr;gap:clamp(1rem,2vw,2rem);align-items:end}
 .reel-section h2{font-size:clamp(2rem,3.6vw,3.5rem);line-height:1.05;letter-spacing:-.025em;margin-bottom:1rem}.reel-section .quiet{margin-top:.75rem}
@@ -126,7 +126,7 @@ main>.proof{padding-top:clamp(3rem,5.5vw,5.5rem)}
 .services li>p{max-width:38ch}
 .see{margin-top:1.1rem;display:grid;justify-items:start}
 .see a{padding:.35rem 0;text-decoration-color:#161c3666}.see a:hover{text-decoration-color:currentColor}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,3vw,3rem);margin:clamp(5rem,9vw,9rem) 0}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,3vw,3rem);margin:clamp(3rem,4.5vw,5rem) 0}
 .pair+.feature{margin-top:0}
 .half{display:grid;grid-template-columns:3fr 4fr;gap:clamp(1rem,2vw,2rem);align-items:end}
 .frames.one{display:block;margin:0;grid-column:auto}
@@ -159,8 +159,7 @@ thead th{color:var(--quiet);font-size:.9375rem}th:first-child{text-align:left;pa
 .quotes figure+figure{margin-top:2.5rem}.quotes figcaption{margin-top:.9rem;font-weight:500}.quotes figcaption span{display:block;font-weight:400;color:var(--quiet)}
 .slot{border:2px dashed var(--quiet);padding:1.5rem;align-self:start}.slot p{max-width:52ch}
 .process ol li h3{margin:0}
-.resume{margin-top:.6rem}.hero .cta .resume{font-size:1rem;font-weight:400;text-decoration-thickness:1px;padding-bottom:0}
-.contact-links{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem}
+.hero .cta .resume{font-size:1rem;font-weight:400;text-decoration-thickness:1px;padding:.35rem 0}
 .extra p{margin-bottom:1rem}.extra h2{margin-bottom:.4rem}.extra .wide-player{max-width:60rem}
 
 /* ---------- Picture framing. html[data-frames] picks the look: outline, or mat; none = edge to edge ---------- */
@@ -177,21 +176,24 @@ html[data-frames=mat] .strip img{background:#fff;border:1px solid #161c3640;padd
 .try button{padding:.6rem .9rem;text-decoration:none}.try [aria-pressed=true]{background:#fff;color:var(--ink)}
 
 /* ---------- Contact ---------- */
-.contact{margin-top:var(--gap);background:var(--ink);color:#fff;padding:clamp(4rem,8vw,8rem) var(--edge) var(--edge)}
+.contact{margin-top:var(--gap);background:var(--ink);color:#fff;padding:clamp(2.75rem,4.5vw,5rem) var(--edge) clamp(1rem,1.6vw,1.5rem);display:grid;grid-template-columns:1fr auto;column-gap:clamp(2rem,5vw,6rem);align-items:end}
 .contact :focus-visible{outline-color:#fff}
-.contact h2{font-size:clamp(1.375rem,2.05vw,2rem);line-height:1.2;letter-spacing:-.012em;margin:0}
-.contact-big{display:block;width:fit-content;font-size:clamp(5rem,21.5vw,26rem);line-height:1;letter-spacing:-.055em;margin:.04em 0 .16em -.05em;text-decoration-thickness:.025em;text-underline-offset:.1em;text-decoration-color:#ffffff59;transition:text-decoration-color .3s}
-.contact-big:hover{text-decoration-color:#fff}
-.contact-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.5rem 2rem;font-size:1.125rem}
-.copy{margin-left:1rem}.copy-status{margin-left:.75rem;color:#c3c7d6}
-footer{display:flex;flex-wrap:wrap;gap:.25rem 2rem;align-items:center;margin-top:clamp(3rem,6vw,6rem);font-size:.9375rem;color:#c3c7d6}
+.contact h2{grid-column:1/-1;font-size:clamp(1.375rem,2.05vw,2rem);line-height:1.2;letter-spacing:-.012em;margin:0}
+/* The line sits under the letters exactly: it starts at the stem of the E, not at the edge of the text box */
+.contact-big{justify-self:start;font-size:clamp(4.5rem,14.5vw,17rem);line-height:.95;letter-spacing:-.055em;margin:.06em 0 0 -.06em;padding:0 .015em .1em 0;text-decoration:none;white-space:nowrap;background:linear-gradient(#ffffff66,#ffffff66) .06em 100%/calc(100% - .06em) .026em no-repeat;transition:background-size .35s}
+@media(hover:hover){.contact-big:hover{background-size:35% .026em}}
+.contact-row{display:grid;justify-items:start;font-size:1.0625rem;line-height:1.4}
+.contact-links{display:grid;justify-items:start}
+.contact .copy{padding:.5rem 0;margin:0}.copy-status{display:block;color:#c3c7d6}
+.address span:first-child{display:block}
+footer{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 1.75rem;align-items:center;margin-top:clamp(1.75rem,3vw,3.25rem);padding-top:.75rem;border-top:1px solid #ffffff2e;font-size:.9375rem;color:#c3c7d6}
 footer p{margin-right:auto}
 
 /* ---------- Case studies ---------- */
 .case-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:var(--edge)}
 .case-top>a{text-decoration:none;font-weight:500;font-size:1.1875rem;padding:.4rem 0}
 .case-top nav{display:flex;gap:1.75rem}
-.case{padding:clamp(2.5rem,6vw,6rem) var(--edge) 0;display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(2.5rem,5vw,5rem) clamp(1rem,2vw,2rem)}
+.case{padding:clamp(1.5rem,3vw,3rem) var(--edge) 0;display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(2rem,3.4vw,3.5rem) clamp(1rem,2vw,2rem)}
 .case>*{grid-column:1/-1}
 .case-head h1{font-size:clamp(2.5rem,7vw,7.25rem);line-height:.98;letter-spacing:-.04em;font-weight:400;max-width:14ch}
 .case-head p{font-size:clamp(1.25rem,1.9vw,1.75rem);line-height:1.35;margin-top:1.5rem;max-width:40ch}
@@ -202,7 +204,7 @@ footer p{margin-right:auto}
 .has-video .case-text{grid-column:7/13}
 .case-text>p{max-width:58ch}
 .case-text>p+p{margin-top:1em}
-.case-text h2{font-size:1.5rem;letter-spacing:-.015em;margin:2.5rem 0 .6rem}
+.case-text h2{font-size:1.5rem;letter-spacing:-.015em;margin:2rem 0 .5rem}
 .numbers{display:grid;grid-template-columns:repeat(2,1fr);gap:1.75rem 1.5rem;margin-top:2.25rem}
 .numbers div{display:block}
 .numbers dd{font-size:clamp(2.25rem,3.4vw,3.25rem);line-height:1.05;letter-spacing:-.03em}
@@ -222,7 +224,7 @@ footer p{margin-right:auto}
 .next a:hover{background-size:100% 1px}
 
 /* ---------- Upright screens: two-line name above, portrait rising into it ---------- */
-@media(max-width:1023px),(max-aspect-ratio:1/1){
+@media(max-width:1023px) and (max-aspect-ratio:5/4),(max-aspect-ratio:1/1){
   .hero{--fs:23.2vw;display:grid;grid-template:auto auto minmax(calc(min(106vw,60svh)*.66),1fr) auto/minmax(0,1fr);height:auto;min-height:max(100svh,36rem);max-height:none}
   .hero>*{position:relative}
   .hero .backdrop{position:absolute}
@@ -260,8 +262,22 @@ footer p{margin-right:auto}
   .rows li a{grid-template-columns:1fr}.rows li span{grid-column:1}
   .exp ol li,.edu ul,.services ul,.more{grid-template-columns:1fr}
   .proof dl{grid-template-columns:1fr 1fr}.proof dl div:nth-child(4){grid-column:1/-1}.proof dt{min-height:0}.proof dl{align-items:start}
-  .hero .cta .resume{margin-top:.35rem}
+  .hero .cta .resume{margin-top:0}
   .player,.has-video .case-text,.case-text{grid-column:1/-1}
   .case>.player{justify-self:center;width:min(100%,22rem)}
-  .copy{display:block;margin-left:0}.copy-status{display:block;margin:0}
+  .contact{grid-template-columns:1fr}.contact-big{font-size:clamp(4rem,23vw,9rem)}.contact-row{margin-top:1.25rem}
 }
+@media(max-width:399px){.hero .top{column-gap:.5rem}.hero .top nav{gap:.6rem;font-size:.9375rem}}
+@media(max-width:359px){.hero .top{grid-template-columns:1fr}.hero .top nav{margin-top:.1rem}}
+/* Short laptop windows: the menu takes two columns so it stays clear of the name */
+@media(max-height:680px) and (min-width:1000px){.top nav{grid-template-columns:auto auto;column-gap:1.75rem}}
+/* Phones held sideways, and very short windows */
+@media(max-height:499px) and (min-aspect-ratio:5/4){
+  .hero{min-height:320px;--h:min(94svh,61vw);--fs:11.9vw}
+  .place{display:none}.top{grid-template-columns:1fr auto}
+  .top nav{display:flex;gap:1.25rem}.top nav a{padding:.35rem 0 .5rem}
+  .hero h1{font-size:1rem}.role,.top nav{font-size:.875rem}
+  .rule{bottom:5.6rem}.bottom{height:5.6rem;padding-top:.6rem;font-size:.8125rem;line-height:1.35}
+  .cta a{font-size:1rem;padding:.1rem 0 .2rem}.hero .cta .resume{font-size:.875rem;padding:.25rem 0}
+}
+@media(max-height:499px) and (min-aspect-ratio:5/4) and (max-width:739px){.bio{display:none}.bottom{justify-content:flex-end}}
