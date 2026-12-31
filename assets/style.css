@@ -163,6 +163,19 @@ thead th{color:var(--quiet);font-size:.9375rem}th:first-child{text-align:left;pa
 .contact-links{display:flex;flex-wrap:wrap;gap:.25rem 1.75rem}
 .extra p{margin-bottom:1rem}.extra h2{margin-bottom:.4rem}.extra .wide-player{max-width:60rem}
 
+/* ---------- Picture framing. html[data-frames] picks the look: outline, or mat; none = edge to edge ---------- */
+html[data-frames] .frames:not(.one){margin-inline:0!important;overflow:visible}
+html[data-frames] .frames.one{overflow:visible}
+html[data-frames] .reel-section .wide-player{margin-right:0}
+html[data-frames=outline] .frames:not(.one){gap:clamp(.5rem,1vw,1rem)}
+html[data-frames=outline] :is(.frames img,.player video,.strip img){outline:1.5px solid var(--ink);outline-offset:0}
+html[data-frames=mat] :is(.frames,.wide-player){background:#fff;border:1px solid #161c3640;padding:clamp(.5rem,1.1vw,1.1rem)}
+html[data-frames=mat] .frames:not(.one){gap:clamp(.4rem,.8vw,.8rem)}
+html[data-frames=mat] .strip img{background:#fff;border:1px solid #161c3640;padding:.6rem}
+@media(max-width:1023px){html[data-frames] .reel-section .wide-player{margin-inline:0}}
+.try{position:fixed;z-index:30;left:50%;bottom:1rem;transform:translateX(-50%);display:flex;background:var(--ink);color:#fff;padding:.35rem;font-size:.9375rem;white-space:nowrap}
+.try button{padding:.6rem .9rem;text-decoration:none}.try [aria-pressed=true]{background:#fff;color:var(--ink)}
+
 /* ---------- Contact ---------- */
 .contact{margin-top:var(--gap);background:var(--ink);color:#fff;padding:clamp(4rem,8vw,8rem) var(--edge) var(--edge)}
 .contact :focus-visible{outline-color:#fff}
